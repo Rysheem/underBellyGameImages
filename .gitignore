@@ -1,0 +1,65 @@
+# Unity files to ignore
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+UserSettings/
+Logs/
+
+# Exclude cache files
+*.pidb
+*.suo
+*.user
+*.booproj
+*.csproj
+*.vcxproj
+
+# Exclude Unity Collaborate files
+*.collab
+
+# Exclude files from Version Control
+.DS_Store
+Thumbs.db
+
+# Visual Studio project files
+.vscode/
+.vs/
+
+# Compiled Object files
+*.slo
+*.lo
+*.o
+*.obj
+
+# Precompiled Headers
+*.gch
+*.pch
+
+# Fortran module files
+*.mod
+*.smod
+
+# Compiled Static libraries
+*.lai
+*.la
+*.a
+#*.lib
+
+# Executables
+*.exe
+*.out
+*.app
+
+# Build
+build
+
+#Visual Studio
+
+*.vs 
+
+# Build
+build
+
+# Additional folder exclusions
+MemoryCaptures/
